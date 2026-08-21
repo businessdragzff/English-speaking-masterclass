@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Communication Advantage — Aditya Solanki</title>
+<meta name="description" content="A 4-module practical system to speak clearly, connect in conversation, command a room, and communicate with influence. By Aditya Solanki.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<div class="app" id="app" data-state="landing">
+
+  <!-- ================= SCREEN 1 — LANDING ================= -->
+  <section class="screen" data-screen="landing">
+    <header class="topbar">
+      <span class="wordmark">Communication Advantage</span>
+      <svg class="lock-icon" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="3" y="8" width="12" height="8" rx="1.5" stroke="currentColor" stroke-width="1.4"/>
+        <path class="shackle" d="M6 8V6a3 3 0 0 1 6 0v2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+      </svg>
+    </header>
+
+    <section class="hero">
+      <p class="eyebrow">A course by Aditya Solanki</p>
+      <h1 class="headline">Speaking better English is less about knowing it — much more about using it.</h1>
+      <p class="dek">A 4-module practical system to help you speak clearly, connect in conversation, command a room, and communicate with influence.</p>
+      <div class="cta-row">
+        <button class="btn btn-primary" data-action="buy">Buy the course — ₹109</button>
+        <a href="#modules" class="btn-ghost">See what's inside ↓</a>
+      </div>
+    </section>
+
+    <section class="modules" id="modules">
+      <p class="section-label">Four modules. One system.</p>
+      <div class="module-list">
+        <article class="module">
+          <span class="module-index mono">01</span>
+          <div>
+            <h3>Speak</h3>
+            <p class="module-sub">English Speaking &amp; Verbal Clarity</p>
+            <p class="module-desc">Close the gap between understanding English and actually using it — the 5E practice method, plus a 7-day challenge.</p>
+          </div>
+        </article>
+        <article class="module">
+          <span class="module-index mono">02</span>
+          <div>
+            <h3>Connect</h3>
+            <p class="module-sub">Communication &amp; Conversation</p>
+            <p class="module-desc">Listen properly, start conversations, ask better questions, and read the room — with a 7-day conversation system.</p>
+          </div>
+        </article>
+        <article class="module">
+          <span class="module-index mono">03</span>
+          <div>
+            <h3>Command</h3>
+            <p class="module-sub">Confidence &amp; Public Speaking</p>
+            <p class="module-desc">Control your voice, presence and structure to speak to a room, not just a person — a 14-day challenge.</p>
+          </div>
+        </article>
+        <article class="module">
+          <span class="module-index mono">04</span>
+          <div>
+            <h3>Influence</h3>
+            <p class="module-sub">Persuasion, Storytelling &amp; Professional Communication</p>
+            <p class="module-desc">Make your ideas clear, credible and memorable — for interviews, negotiations and work, with a 7-day challenge.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="creator">
+      <img class="creator-photo" src="assets/aditya-photo.jpg" alt="Aditya Solanki">
+      <div>
+        <p class="creator-name">Aditya Solanki</p>
+        <p class="creator-role">Founder &amp; CEO, Fable &amp; Co — fableco.in</p>
+        <a class="creator-ig" href="https://www.instagram.com/adityatales?utm_source=qr&amp;igsh=MTVvMDl3NTRmaDYxYw==" target="_blank" rel="noopener">Instagram ↗</a>
+      </div>
+    </section>
+
+    <footer class="landing-footer">
+      <button class="btn btn-primary" data-action="buy">Buy the course — ₹109</button>
+    </footer>
+  </section>
+
+  <!-- ================= SCREEN 2 — PAYMENT ================= -->
+  <section class="screen screen-payment" data-screen="payment" hidden>
+    <div class="app" style="padding:0;">
+      <header class="topbar">
+        <button class="back-btn" data-action="back">← Back</button>
+        <span class="wordmark mid-on-dark">Step 2 of 2</span>
+      </header>
+      <div class="payment-card">
+        <p class="eyebrow">Scan to pay</p>
+        <h2>₹109 — any UPI app</h2>
+        <div class="qr-wrap">
+          <img class="qr-image" src="assets/payment-qr.png" alt="UPI QR code for businessdragzff@okaxis">
+        </div>
+        <div class="upi-row">
+          <span class="upi-id" id="upi-id">businessdragzff@okaxis</span>
+          <button class="btn btn-small btn-invert" data-action="copy-upi">Copy</button>
+        </div>
+        <button class="btn btn-primary" data-action="confirm">I've completed the payment — Unlock the course</button>
+        <p class="fineprint">Access unlocks as soon as you confirm. Keep your payment screenshot handy just in case.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SCREEN 3 — UNLOCKED ================= -->
+  <section class="screen screen-unlocked" data-screen="unlocked" hidden>
+    <header class="topbar">
+      <span class="wordmark">You're in</span>
+      <svg class="lock-icon unlocked" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="3" y="8" width="12" height="8" rx="1.5" stroke="currentColor" stroke-width="1.4"/>
+        <path class="shackle" d="M6 8V6a3 3 0 0 1 6 0v2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+      </svg>
+    </header>
+    <section class="unlocked-intro">
+      <h2>Your course is ready.</h2>
+      <p>All 4 modules — yours to keep.</p>
+    </section>
+    <section class="download-list">
+      <a class="download-card" href="assets/module-01-speak.pdf" download>
+        <span class="module-index mono">01</span>
+        <span class="dl-title">Speak — English Speaking &amp; Verbal Clarity</span>
+        <span class="dl-btn">Download PDF ↓</span>
+      </a>
+      <a class="download-card" href="assets/module-02-connect.pdf" download>
+        <span class="module-index mono">02</span>
+        <span class="dl-title">Connect — Communication &amp; Conversation</span>
+        <span class="dl-btn">Download PDF ↓</span>
+      </a>
+      <a class="download-card" href="assets/module-03-command.pdf" download>
+        <span class="module-index mono">03</span>
+        <span class="dl-title">Command — Confidence &amp; Public Speaking</span>
+        <span class="dl-btn">Download PDF ↓</span>
+      </a>
+      <a class="download-card" href="assets/module-04-influence.pdf" download>
+        <span class="module-index mono">04</span>
+        <span class="dl-title">Influence — Persuasion &amp; Professional Communication</span>
+        <span class="dl-btn">Download PDF ↓</span>
+      </a>
+    </section>
+  </section>
+
+</div>
+
+<div aria-live="polite" class="sr-only" id="live-region" style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0);"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
